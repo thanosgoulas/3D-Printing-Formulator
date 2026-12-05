@@ -1,32 +1,38 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
-type: software
+message: "If you use this software in your research, please cite it as below."
 title: "The 3D Printing Formulator"
-version: "1.1"
-date-released: "2026"
+abstract: "A calculator for ceramic resin and paste formulations used in vat photopolymerisation and direct ink writing: it works out the amount of each material to weigh for a target solids loading, or the composition of a given recipe."
+type: software
 authors:
   - family-names: Goulas
     given-names: Athanasios
     alias: Thanos
     email: thanosgoulas@outlook.com
-    orcid: "https://orcid.org/0000-0002-5478-8117"
-abstract: >
-  A standalone desktop application for designing ceramic resin
-  and paste formulations for additive manufacturing. Supports
-  forward formulation (amounts to composition) and inverse
-  solving (target solids loading to amounts), with a built-in
-  editable materials database, PDF export, and blend support.
+version: "2.0.0"
+date-released: "2026-12-05"
+doi: 10.5281/zenodo.19558281
 keywords:
-  - 3D printing
   - additive manufacturing
-  - ceramic
-  - formulation
-  - DLP
+  - ceramics
   - vat photopolymerisation
-  - resin
-  - paste
-  - inverse solver
-license: "LicenseRef-proprietary"
-repository-code: "https://github.com/thanosgoulas/3D-Printing-Formulator"
-doi: "10.5281/zenodo.19558281"
-url: "https://doi.org/10.5281/zenodo.19558281"
+  - digital light processing
+  - direct ink writing
+  - formulation
+  - solids loading
+references:
+  - type: article
+    title: "Enabling accessible additive manufacturing of alumina ceramics through formulation design"
+    authors:
+      - family-names: Goulas
+        given-names: Athanasios
+    journal: "Materials & Design"
+    year: 2025
+    doi: 10.1016/j.matdes.2025.114601
+  - type: article
+    title: "Formulation-driven additive manufacturing of 3YSZ advanced ceramics via digital light processing"
+    authors:
+      - family-names: Goulas
+        given-names: Athanasios
+    journal: "Open Ceramics"
+    year: 2025
+    doi: 10.1016/j.oceram.2025.100785

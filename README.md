@@ -1,157 +1,127 @@
 # The 3D Printing Formulator
 
-**Version 1.1** | Developed by Dr Athanasios (Thanos) Goulas | © 2026 All Rights Reserved
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19558281.svg)](https://doi.org/10.5281/zenodo.19558281)
+
+A calculator for ceramic resin and paste formulations used in **vat photopolymerisation (DLP/SLA)** and **direct ink writing**. Tell it the solids loading you want and it works out how much of each material to weigh, or give it your amounts and it works out the composition.
+
+**Version 2.0** · Windows · by Dr Athanasios (Thanos) Goulas
+
+![The Inverse Solver with a 45 vol.% alumina recipe](docs/screenshots/inverse-solver.png)
 
 ---
 
-## ⬇️ Download
+## Download
 
-> **Free to download and use for academic and non-commercial research purposes.**
+1. Go to **[Releases](../../releases/latest)** and download **`3D Printing Formulator 2.0 Windows.zip`**.
+2. Unzip it anywhere: Desktop, Documents or a USB stick. There is nothing to install.
+3. Double-click **`3D Printing Formulator 2.0.exe`**.
 
-📦 **[Download The 3D Printing Formulator v1.1](https://doi.org/10.5281/zenodo.19558281)**
+**Windows SmartScreen** may say it "protected your PC" the first time, because the app is not code-signed. Click **More info → Run anyway**.
 
-> **Installation:** No installation required. Download the `.zip` file,
-> extract it, and run `3D Printing Formulator.exe` directly.
->
-> **System requirements:** Windows 10 or later.
->
-> ⚠️ **Windows Security Note:** Windows may show a SmartScreen warning.
-> To proceed:
-> 1. Click **"More info"**
-> 2. Click **"Run anyway"**
->
-> The software is safe and open source — you can verify the source code
-> directly in this repository.
+**Requirements:** Windows 10 or 11 with the Microsoft Edge WebView2 Runtime. Windows 11 and up-to-date Windows 10 already have it; if the app asks for it, install it from [Microsoft](https://developer.microsoft.com/microsoft-edge/webview2/).
 
----
+## What it does
 
-## Author
+**Inverse Solver**: choose a target loading, get the amounts.
+Set your powder as **Primary** (how much you have), your monomer or monomer blend as **Balance**, and add the rest as percentages of other components. The app solves the Balance amount so the powder hits your target, for example 45 vol.% or 80 wt.%.
 
-**Dr Athanasios (Thanos) Goulas**
-2026
+**Forward Formulator**: enter the amounts, get the composition.
+Give each component as a mass, a volume or a percentage of another component or of the whole batch. The app calculates wt.%, vol.% and the mixture density.
 
-> This software was developed independently by the Author in personal
-> time, using personal resources. It is not affiliated with, nor a
-> deliverable of, any funded research project or institutional programme.
+Results update as you type; there is no Solve button.
 
----
+### Features
 
-## Description
+- **About 200 materials** with density, refractive index, molecular weight and, for monomers, functionality. You can add your own.
+- **Monomer blends** saved as one material, with their density calculated by ideal mixing. Hover over or click the blend icon next to a blend in a recipe to see how much of each monomer to weigh.
+- **PDF report** with a tick box for each component and the blend breakdown, ready for the lab notebook.
+- **Copy results table** for pasting into Excel, or email the results.
+- **Saved recipes** as `.json` files, including recipe files from version 1.1. You can also drag a recipe file onto the window to open it.
+- **11 languages:** English, Ελληνικά, Français, Deutsch, Español, Italiano, Nederlands, 中文, 日本語, 한국어, हिन्दी.
+- **Dark mode**, four text sizes, a colour-blind safe palette and larger click targets.
+- **Keyboard shortcuts** for everything (press **F1** for Help).
+- **Help** with the formulae written out properly and a worked example.
 
-The 3D Printing Formulator is a standalone desktop application designed
-to assist researchers and practitioners in formulating ceramic resins
-and pastes for additive manufacturing. It provides a structured,
-user-friendly interface for calculating and optimising formulation
-parameters.
+| | |
+|---|---|
+| ![Blend breakdown](docs/screenshots/blend-breakdown.png) | ![Materials database](docs/screenshots/materials-database.png) |
+| ![Help with typeset formulae](docs/screenshots/help-formulae.png) | ![Dark mode](docs/screenshots/dark-mode.png) |
 
-The tool works in two directions:
+<p align="center"><img src="docs/screenshots/pdf-report.png" alt="PDF report" width="420"></p>
 
-- **Forward Formulator** — you decide the amounts, the app calculates
-  the final composition (wt.%, vol.%, mixture density)
-- **Inverse Solver** — you decide the composition you want, the app
-  calculates the amounts for you
+## Your data
 
-Additional features include:
+**Recipes** are ordinary `.json` files saved wherever you choose. They work on any computer.
 
-- Built-in Materials Database with ~200 editable entries
-- PDF export of results
-- Save/Load functionality for recipes
-- Blend support with per-constituent mass breakdown on hover
-- Merge DB for safe database upgrades
-- 10-language user interface
-- Comprehensive built-in Help & User Guide
+**The materials database, the "Saved recipes" list and your settings** are kept **on each computer**, in your Windows user profile (`%APPDATA%`):
 
----
+- Using the app on a new computer or from a USB stick on several computers? Use **Materials DB → Export DB** on one computer and **Import DB** on the other.
+- The app keeps these under its own file name. **If you rename the `.exe`, it starts with a fresh database and settings.** Your recipe files are not affected.
+- The app writes nothing next to the `.exe`. A small window-position file is kept in `%APPDATA%\com.thanosgoulas.formulator`.
 
-## What's New in v1.1
+### Backing up the materials database
 
-- Bug fixes
-- Blend breakdown tooltip — hover over a blend component after Solve to see individual masses
-- Merge DB — safely add new default materials without affecting custom entries
-- Materials added to the default database
-- Materials' properties corrected
+In **Materials DB**:
 
-See [WHATS_NEW.txt](WHATS_NEW.txt) for full details.
+| Button | What it does |
+|---|---|
+| **Export DB** | Saves the whole database as a file: your materials, blends, edits and functionality values. |
+| **Import DB** | Loads a database file: adds new materials **and updates** existing ones with the file's values. |
+| **Merge DB** | Adds only the materials you don't have yet. Nothing you already have is changed. |
+| **Copy as JSON** | Copies the database as text. |
 
----
+Export your database now and then, especially before moving to a new computer.
 
-## Screenshots
+### Upgrading from version 1.1
 
-### Main Interface
-![Main Interface](Main_UI.png)
+- **Recipes:** version 1.1 recipe files open as they are.
+- **Materials database:** version 1.1 kept it in `%APPDATA%\3DPrintingFormulator\3dpformulator_materialsdatabase.json`. The first time version 2.0 starts, it looks for that file. If you added materials or blends in 1.1, it lists them and offers to add them. It asks only once.
+- **Values you changed in 1.1:** if you changed the values of built-in materials in 1.1 (for example a different density), the automatic offer leaves those alone. Bring them across with **Import DB** on the old file.
+- **Doing it by hand:** you can also use **Merge DB** on that file at any time.
 
-### Materials Database
-![Materials Database](Materials_Database.png)
+## What's new in 2.0
 
-### Help & User Guide
-![Help and User Guide](Help_Section.png)
+The 2.0 release is a complete redesign. The calculations are **unchanged from version 1.1**: every result was checked against 1.1 on 20,000 random recipes. See [CHANGELOG.md](CHANGELOG.md) for the full list.
 
----
+### Experimental: theoretical polymerisation shrinkage
 
-## Example Formulations
+The blend breakdown also shows each monomer's **theoretical maximum volume shrinkage** at full C=C conversion, and the blend's, combined by volume fraction:
 
-Two example recipe files from published research are available as a
-separate download alongside this release:
+$$S_{\max}\ (\%) = -1.38 + 2668\,\frac{f\,\rho}{M_w}$$
 
-📦 **Example Formulations.zip**
+Here $f$ is the functionality (reactive C=C groups per molecule), $\rho$ the density and $M_w$ the molecular weight. The equation is from A. Moeck et al., *Shrinkage of UV Oligomers and Monomers*. Measured shrinkage is usually lower, often about half to three quarters of this, because real conversion is below 100 %. Treat it as an upper limit for comparing resins.
 
-Download, extract, and open the `.json` files using the 📂 Load button
-in the app. These examples demonstrate typical Inverse Solver workflows
-for ceramic resin formulations.
+## Good to know
 
-**Example 1 — Alumina (Al₂O₃) DLP formulation:**
-Goulas et al. (2025). Enabling accessible additive manufacturing of alumina
-ceramics through formulation design. *Materials & Design*, 114601.
-https://doi.org/10.1016/j.matdes.2025.114601
-
-**Example 2 — 3YSZ DLP formulation:**
-Goulas et al. (2025). Formulation-driven additive manufacturing of 3YSZ
-advanced ceramics via digital light processing. *Open Ceramics*, 100785.
-https://doi.org/10.1016/j.oceram.2025.100785
-
-> If you use these formulations in your own work, please cite the
-> original publications as well as this software.
-
----
-
-## Upgrading from v1.0
-
-Your custom materials database is preserved between versions and will
-**not** be overwritten when you install a new release.
-
-To receive new default materials added in v1.1:
-
-1. Download `materials_database_april_2026.json` from the release assets
-2. Open the app → click **🗃 Materials DB** in the sidebar
-3. Click **🔀 Merge DB** and select the downloaded file
-4. The app adds only new entries — your custom materials are never modified
-
----
-
-## Licence
-
-This software is released under a proprietary licence.
-See [LICENCE.txt](LICENCE.txt) for full terms.
-
-In summary:
-- ✅ Free to use for academic and non-commercial research purposes
-- ✅ Must be cited in any publication that uses it
-- ❌ No commercial use without written permission
-- ❌ No modification or redistribution without written permission
-- ❌ No claiming as institutional or project output
-
----
+- **Inverse recipes need a Balance component.** This is normally the monomer or monomer blend that is balanced to reach the solids loading. Enter monomer mixtures as a **blend** set as Balance, rather than as separate rows.
+- **Photoinitiators** are usually dosed as a percentage of the monomer: choose **wt.% to Ref.** and pick the monomer. Typical values are BAPO 0.5 wt.% and TPO 1 wt.%.
+- **Whole-batch percentages:** in the Forward Formulator, using **wt.% of Total** and **vol.% of Total** in the same recipe gives values that are very slightly approximate. This is the same as version 1.1. Either one on its own is exact.
+- **One copy at a time:** run only one copy of the app at a time. A second copy may refuse to start, or may not be able to save or open files. If that happens the app shows a message, and closing every copy and reopening fixes it.
+- **Check your densities:** database values come from Sigma-Aldrich, PubChem, NIST, the CRC Handbook and manufacturer datasheets. Always check them against your supplier's datasheet.
 
 ## Citation
 
-If you use this software in your research, please cite it as:
+If you use the Formulator in your research, please cite it:
 
-Goulas, A. (2026). The 3D Printing Formulator (v1.1).
-[Software]. https://doi.org/10.5281/zenodo.19558281
+> Goulas, A. (2026). *The 3D Printing Formulator* (Version 2.0) [Software]. https://doi.org/10.5281/zenodo.19558281
 
----
+The example formulations come from:
 
-## Contact
+- Goulas et al. (2025). Enabling accessible additive manufacturing of alumina ceramics through formulation design. *Materials & Design*, 114601. https://doi.org/10.1016/j.matdes.2025.114601
+- Goulas et al. (2025). Formulation-driven additive manufacturing of 3YSZ advanced ceramics via digital light processing. *Open Ceramics*, 100785. https://doi.org/10.1016/j.oceram.2025.100785
 
-For licensing, permissions, or enquiries contact the Author
-at: thanosgoulas@outlook.com
+GitHub's **"Cite this repository"** button uses [CITATION.cff](CITATION.cff).
+
+## For developers
+
+- [docs/BUILDING.md](docs/BUILDING.md): build the Windows app from source.
+- [docs/TESTING.md](docs/TESTING.md): the automated test suites and how to run them.
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md): how the code is organised.
+
+## Licence
+
+Copyright © 2026 Dr Athanasios (Thanos) Goulas. All rights reserved. Free for non-commercial academic and research use with attribution; see [LICENCE.md](LICENCE.md). Open-source components keep their own licences; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
+## Feedback
+
+To report a problem, suggest a material or correct a value, open an [issue](../../issues) or email **thanosgoulas@outlook.com**.
