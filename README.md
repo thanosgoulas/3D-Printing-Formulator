@@ -87,7 +87,9 @@ The 2.0 release is a complete redesign. The calculations are **unchanged from ve
 
 The blend breakdown also shows each monomer's **theoretical maximum volume shrinkage** at full C=C conversion, and the blend's, combined by volume fraction:
 
-$$S_{\max}\ (\%) = -1.38 + 2668\,\frac{f\,\rho}{M_w}$$
+```math
+S_{\max}\,(\%) = -1.38 + 2668\,\frac{f\,\rho}{M_w}
+```
 
 Here $f$ is the functionality (reactive C=C groups per molecule), $\rho$ the density and $M_w$ the molecular weight. The equation is from A. Moeck et al., *Shrinkage of UV Oligomers and Monomers*. Measured shrinkage is usually lower, often about half to three quarters of this, because real conversion is below 100 %. Treat it as an upper limit for comparing resins.
 
