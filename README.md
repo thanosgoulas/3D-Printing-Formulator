@@ -93,6 +93,8 @@ S_{\max}\,(\%) = -1.38 + 2668\,\frac{f\,\rho}{M_w}
 
 Here $f$ is the functionality (reactive C=C groups per molecule), $\rho$ the density and $M_w$ the molecular weight. The equation is from A. Moeck et al., *Shrinkage of UV Oligomers and Monomers*. Measured shrinkage is usually lower, often about half to three quarters of this, because real conversion is below 100 %. Treat it as an upper limit for comparing resins.
 
+> Moeck, A., Bianchi, R., Petry, V., Weder, R., & Helsby, D. (2014). Shrinkage of UV oligomers and monomers. In *Proceedings of the RadTech 2014 UV & EB Technology Expo & Conference*, Rosemont, IL, USA. RadTech International North America. [radtech.org/proceedings/2014](https://radtech.org/proceedings/2014/papers/Formulation/Moeck%20-%20Shrinkage%20of%20UV%20Oligomers%20and%20Monomers.pdf)
+
 ## Good to know
 
 - **Inverse recipes need a Balance component.** This is normally the monomer or monomer blend that is balanced to reach the solids loading. Enter monomer mixtures as a **blend** set as Balance, rather than as separate rows.
