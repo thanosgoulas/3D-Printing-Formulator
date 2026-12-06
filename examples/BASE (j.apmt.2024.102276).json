@@ -1,0 +1,37 @@
+{
+  "recipe_name": "BASE (j.apmt.2024.102276)",
+  "mode": "inverse",
+  "target_mode": "vol.%",
+  "target_value": "46",
+  "components": [
+    {
+      "name": "Sodium β″-alumina",
+      "density": 3.27,
+      "value": 200,
+      "ref_name": "DISPERBYK-111",
+      "rel_mode": "Primary",
+      "anchor_mode": "Mass (g)"
+    },
+    {
+      "name": "DISPERBYK-111",
+      "density": 1.16,
+      "value": 3,
+      "ref_name": "Sodium β″-alumina",
+      "rel_mode": "wt.% to Reference"
+    },
+    {
+      "name": "HDDA 50% / TMPTA 50%",
+      "density": 1.0572,
+      "value": 0,
+      "ref_name": "TPO",
+      "rel_mode": "Balance"
+    },
+    {
+      "name": "TPO",
+      "density": 1.218,
+      "value": 0.75,
+      "ref_name": "HDDA 50% / TMPTA 50%",
+      "rel_mode": "wt.% to Reference"
+    }
+  ]
+}
