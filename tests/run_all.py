@@ -8,7 +8,7 @@ PDF checks also need poppler-utils (pdftotext, pdfinfo, pdfimages, pdftoppm) on 
 import subprocess, sys, re, time, os
 
 SUITES = ["ui_suite", "ui_controls", "ui_deep", "kb_test", "picker_test", "bridge_test", "db_upgrade", "db_func", "fn_test",
-          "shrink_test", "nobal", "edge_ui", "pdf_unicode", "stress", "memleak"]
+          "shrink_test", "nobal", "examples_test", "edge_ui", "pdf_unicode", "stress", "memleak"]
 quick = "--quick" in sys.argv
 total_p = total_f = 0; t0 = time.time(); bad = []
 for s in SUITES:
