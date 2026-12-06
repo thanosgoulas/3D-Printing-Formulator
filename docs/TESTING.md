@@ -38,6 +38,7 @@ Run from inside `tests/`. Failing suites write a log to `tests/out/`, together w
 | `db_func.py`, `fn_test.py` | Adding, editing and searching materials; comma decimals; the functionality column; upgrading a stored database. |
 | `shrink_test.py` | The experimental shrinkage figures against the equation, in English, German and dark mode. |
 | `nobal.py` | The message for an inverse recipe without a Balance. |
+| `examples_test.py` | Every recipe in `examples/` opens, hits its target, shows its blend breakdown and matches version 1.1. |
 | `edge_ui.py` | Non-Latin names in the PDF, unsafe file names (`CON`, `A/B:C`), very large and very small amounts, zero or negative densities, a 5 MB / 2,500-row recipe file, full browser storage. |
 | `pdf_unicode.py` | Japanese, Korean, Russian and Hindi names drawn into the PDF, and a long title. |
 | `stress.py` | 150-row recipes (open time, typing speed, memory, 8-page PDF); every screen in every language checked for leftover English, placeholders and cut-off text; the smallest window. |

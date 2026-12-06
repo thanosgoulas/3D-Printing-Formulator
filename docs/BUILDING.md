@@ -53,7 +53,7 @@ In a normal browser the app saves files as downloads. Inside the Windows wrapper
 | Setting | Why |
 |---|---|
 | `"port": 51791` | A fixed port keeps the page's origin the same every launch, so the materials database, saved-recipe list and settings (browser storage) persist. |
-| `"dataLocation": "system"` | Neutralinojs' own files (window size and position) go to `%APPDATA%\com.thanosgoulas.formulator` instead of a `.tmp` folder next to the `.exe`. |
+| `"dataLocation": "system"` | Neutralinojs' own files (window size and position) go to `%APPDATA%\3DPrintingFormulator` instead of a `.tmp` folder next to the `.exe`. |
 | `"tokenSecurity": "one-time"` | Only the page loaded at start-up can use the native functions. This is why `bridge.js` blocks reload keys and the browser right-click menu. |
 | `"exitProcessOnClose": false` | The window's close button asks the page first, so it can offer to save unsaved work. |
 | `"injectGlobals": false`, `"injectClientLibrary": true` | Injecting both consumes the one-time token twice (error `NE_CL_IVCTOKN`). |

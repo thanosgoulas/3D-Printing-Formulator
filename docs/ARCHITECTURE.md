@@ -29,7 +29,7 @@ legacy/formulator_1.1.py  version 1.1, kept as the reference for the maths check
 |---|---|---|
 | Recipes | `.json` files the user saves | `.json` files the user saves |
 | Materials database, saved-recipe list, settings | browser `localStorage` | WebView2 storage in `%APPDATA%\<exe name>\` |
-| Window size/position | — | `%APPDATA%\com.thanosgoulas.formulator\.tmp\` |
+| Window size/position | — | `%APPDATA%\3DPrintingFormulator\.tmp\` |
 
 `localStorage` keys: `3dpf.materials.v1`, `3dpf.recipes.v1`, `3dpf.settings.v1`, `3dpf.session.v1`, `3dpf.v11-offered`.
 

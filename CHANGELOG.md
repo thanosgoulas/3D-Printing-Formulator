@@ -23,6 +23,8 @@ A complete redesign of the app. **The calculations are unchanged from 1.1:** the
 - MPDDA molecular weight corrected (226.27 → 198.22 g/mol).
 - **Backup and moving computers:** Export DB, Import DB (adds and updates) and Merge DB (adds only new) keep your functionality values and blends.
 - **Upgrading from 1.1:** on first start, the app offers once to add the materials you created in version 1.1.
+- Blends are also recognised from their name (for example "HDDA 50% / TMPTA 50%"), so a shared recipe shows its blend breakdown even if the blend isn't saved on that computer.
+- **Example formulations:** four ready-to-open recipes: alumina, 3YSZ and sodium β″-alumina from the published papers, plus an unpublished 3YSZ paste for direct ink writing.
 
 ### Files and reports
 - **New PDF report:** key figures, tick boxes for weighing out, the basis of each component and blend breakdowns. Chinese, Japanese, Korean, Hindi and Cyrillic names now print correctly.

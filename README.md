@@ -49,6 +49,19 @@ Results update as you type; there is no Solve button.
 
 <p align="center"><img src="docs/screenshots/pdf-report.png" alt="PDF report" width="420"></p>
 
+## Example formulations
+
+The [`examples`](examples) folder holds four ready-to-open recipes. Click one, then **Download raw file** (the ⤓ icon) to save it. Open them with **Open → Open a recipe file…** or drag them onto the window.
+
+| Recipe | Material and process | Source |
+|---|---|---|
+| `Al2O3 (j.matdes.2025.114601).json` | Alumina, 48 vol.%, vat photopolymerisation (DLP) | Goulas et al. (2025), *Materials & Design*, [10.1016/j.matdes.2025.114601](https://doi.org/10.1016/j.matdes.2025.114601) |
+| `3YSZ (j.oceram.2025.100785).json` | 3 mol.% yttria-stabilised zirconia, 46 vol.%, DLP | Goulas et al. (2025), *Open Ceramics*, [10.1016/j.oceram.2025.100785](https://doi.org/10.1016/j.oceram.2025.100785) |
+| `BASE (j.apmt.2024.102276).json` | Sodium β″-alumina solid electrolyte, 46 vol.%, DLP | Goulas et al. (2024), *Applied Materials Today*, [10.1016/j.apmt.2024.102276](https://doi.org/10.1016/j.apmt.2024.102276) |
+| `DIW - 45 vol.% CY3Z-RS (ZirPro).json` | 3YSZ (Saint-Gobain ZirPro CY3Z-RS), 45 vol.% aqueous paste, direct ink writing | Unpublished |
+
+Each recipe is scaled to a convenient batch size; change the Primary amount to scale it to yours.
+
 ## Your data
 
 **Recipes** are ordinary `.json` files saved wherever you choose. They work on any computer.
@@ -57,7 +70,7 @@ Results update as you type; there is no Solve button.
 
 - Using the app on a new computer or from a USB stick on several computers? Use **Materials DB → Export DB** on one computer and **Import DB** on the other.
 - The app keeps these under its own file name. **If you rename the `.exe`, it starts with a fresh database and settings.** Your recipe files are not affected.
-- The app writes nothing next to the `.exe`. A small window-position file is kept in `%APPDATA%\com.thanosgoulas.formulator`.
+- The app writes nothing next to the `.exe`, so it stays tidy on a USB stick. It remembers its window size in `%APPDATA%\3DPrintingFormulator`, the same folder version 1.1 used.
 
 ### Backing up the materials database
 
@@ -111,6 +124,7 @@ If you use the Formulator in your research, please cite it:
 
 The example formulations come from:
 
+- Goulas et al. (2024). Digital light processing of sodium-beta-alumina ceramic electrolytes. *Applied Materials Today*, 102276. https://doi.org/10.1016/j.apmt.2024.102276
 - Goulas et al. (2025). Enabling accessible additive manufacturing of alumina ceramics through formulation design. *Materials & Design*, 114601. https://doi.org/10.1016/j.matdes.2025.114601
 - Goulas et al. (2025). Formulation-driven additive manufacturing of 3YSZ advanced ceramics via digital light processing. *Open Ceramics*, 100785. https://doi.org/10.1016/j.oceram.2025.100785
 

@@ -34,9 +34,9 @@ export function isValidDbFile(data: unknown): data is any[] {
 
 /** Blend composition: stored blend_components, else parse "MAT1 X% / MAT2 Y%" names. */
 export function resolveBlend(name: string, db: Material[]) {
+  // A saved blend first; otherwise read the name ("HDDA 50% / TMPTA 50%"), so recipes shared from another computer still show it
   const mat = db.find(m => m.acronym === name);
-  if (!mat) return null;
-  if (mat.blend_components?.length) return mat.blend_components;
+  if (mat?.blend_components?.length) return mat.blend_components;
   const acr = new Set(db.map(m => m.acronym));
   const parts = name.split("/").map(p => p.trim());
   if (parts.length < 2) return null;

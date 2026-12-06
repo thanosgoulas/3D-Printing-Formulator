@@ -36,3 +36,11 @@ references:
     journal: "Open Ceramics"
     year: 2025
     doi: 10.1016/j.oceram.2025.100785
+  - type: article
+    title: "Digital light processing of sodium-beta-alumina ceramic electrolytes"
+    authors:
+      - family-names: Goulas
+        given-names: Athanasios
+    journal: "Applied Materials Today"
+    year: 2024
+    doi: 10.1016/j.apmt.2024.102276
