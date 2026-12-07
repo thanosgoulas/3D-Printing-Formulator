@@ -1,0 +1,37 @@
+{
+  "recipe_name": "DIW - 45 vol.% CY3Z-RS (ZirPro)",
+  "mode": "inverse",
+  "target_mode": "vol.%",
+  "target_value": "45",
+  "components": [
+    {
+      "name": "3YSZ",
+      "density": 6.05,
+      "value": 20,
+      "ref_name": "",
+      "rel_mode": "Primary",
+      "anchor_mode": "Mass (g)"
+    },
+    {
+      "name": "DISPERBYK-111",
+      "density": 1.16,
+      "value": 4,
+      "ref_name": "3YSZ",
+      "rel_mode": "wt.% to Reference"
+    },
+    {
+      "name": "F127 20 wt.% in DIW",
+      "density": 1.011,
+      "value": 4,
+      "ref_name": "",
+      "rel_mode": "Balance"
+    },
+    {
+      "name": "PEG600",
+      "density": 1.126,
+      "value": 10,
+      "ref_name": "",
+      "rel_mode": "vol.% of Total Suspension"
+    }
+  ]
+}

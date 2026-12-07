@@ -29,6 +29,7 @@ A complete redesign of the app. **The calculations are unchanged from 1.1:** the
 ### Files and reports
 - **New PDF report:** key figures, tick boxes for weighing out, the basis of each component and blend breakdowns. Chinese, Japanese, Korean, Hindi and Cyrillic names now print correctly.
 - **Copy results table** (pastes into Excel) and **Email results**.
+- Recipes are saved as **`.3dpf`** files and materials databases as **`.3dpfdb`** (both plain JSON inside); version 1.1 `.json` files still open.
 - **Saved recipes** list under **Open**. Drag a recipe file onto the window to open it.
 - Version 1.1 recipe files open unchanged. Damaged or unusual files are handled gracefully: unreadable rows are skipped and reported.
 
@@ -38,9 +39,10 @@ A complete redesign of the app. **The calculations are unchanged from 1.1:** the
 
 ### Windows app
 - One small `.exe` (about 5 MB). No installer; it runs from any folder or a USB stick.
-- Nothing is written next to the `.exe`. Settings live in the Windows user profile.
+- Nothing is written next to the `.exe`. The materials database (`materials.3dpfdb`), saved-recipe list and settings are ordinary files in **`%APPDATA%\3DPF`**: easy to back up, and safe if the `.exe` is renamed or moved. Damaged or hand-edited data files never stop the app from starting.
 - Native Save and Open dialogs. Links open in your browser.
 - Clear messages if a file is open in another program, such as a PDF open in Acrobat.
+- Several copies of the app can be open at once. If the app's native side ever fails to start, a plain explanation replaces Neutralino's technical error page.
 
 ### Quality
 - About 260 automated checks: every screen in every language, light and dark, three window sizes and four text sizes. They also cover accessibility, keyboard-only use, Windows file handling, damaged files, extreme values, 150-component recipes, long-session memory use and random-click testing.
