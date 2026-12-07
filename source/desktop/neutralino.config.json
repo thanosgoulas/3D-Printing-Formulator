@@ -1,0 +1,53 @@
+{
+  "applicationId": "3DPF",
+  "version": "2.0.0",
+  "defaultMode": "window",
+  "port": 0,
+  "documentRoot": "/resources/",
+  "url": "/",
+  "enableServer": true,
+  "enableNativeAPI": true,
+  "tokenSecurity": "one-time",
+  "logging": {
+    "enabled": false,
+    "writeToLogFile": false
+  },
+  "modes": {
+    "window": {
+      "title": "The 3D Printing Formulator 2.0",
+      "width": 1400,
+      "height": 880,
+      "minWidth": 1000,
+      "minHeight": 640,
+      "center": true,
+      "icon": "/resources/icon.png",
+      "enableInspector": false,
+      "borderless": false,
+      "maximize": false,
+      "hidden": false,
+      "resizable": true,
+      "exitProcessOnClose": false,
+      "useSavedState": true,
+      "injectGlobals": false,
+      "injectClientLibrary": true,
+      "injectScript": "/resources/js/bridge.js"
+    }
+  },
+  "cli": {
+    "binaryName": "3D-Printing-Formulator",
+    "resourcesPath": "/resources/",
+    "extensionsPath": "/extensions/",
+    "binaryVersion": "6.10.0",
+    "clientVersion": "6.10.0",
+    "clientLibrary": "/resources/js/neutralino.js"
+  },
+  "nativeAllowList": [
+    "app.*",
+    "os.*",
+    "filesystem.*",
+    "window.*",
+    "events.*"
+  ],
+  "dataLocation": "system",
+  "storageLocation": "system"
+}
