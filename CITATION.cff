@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+title: "The 3D Printing Formulator"
+abstract: "A calculator for ceramic resin and paste formulations used in vat photopolymerisation and direct ink writing: it works out the amount of each material to weigh for a target solids loading, or the composition of a given recipe."
+type: software
+authors:
+  - family-names: Goulas
+    given-names: Athanasios
+    alias: Thanos
+    email: thanosgoulas@outlook.com
+version: "2.0.0"
+date-released: "2026-12-05"
+doi: 10.5281/zenodo.19558281
+keywords:
+  - additive manufacturing
+  - ceramics
+  - vat photopolymerisation
+  - digital light processing
+  - direct ink writing
+  - formulation
+  - solids loading
+references:
+  - type: article
+    title: "Enabling accessible additive manufacturing of alumina ceramics through formulation design"
+    authors:
+      - family-names: Goulas
+        given-names: Athanasios
+    journal: "Materials & Design"
+    year: 2025
+    doi: 10.1016/j.matdes.2025.114601
+  - type: article
+    title: "Formulation-driven additive manufacturing of 3YSZ advanced ceramics via digital light processing"
+    authors:
+      - family-names: Goulas
+        given-names: Athanasios
+    journal: "Open Ceramics"
+    year: 2025
+    doi: 10.1016/j.oceram.2025.100785
+  - type: article
+    title: "Digital light processing of sodium-beta-alumina ceramic electrolytes"
+    authors:
+      - family-names: Goulas
+        given-names: Athanasios
+    journal: "Applied Materials Today"
+    year: 2024
+    doi: 10.1016/j.apmt.2024.102276
